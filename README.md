@@ -15,7 +15,7 @@ The UA1206F variant of the UA120 is broken with no plume.
 
 # Requires: Module Manager, Waterfall, Smokescreen
 
-Currently incompatible with: RealPlume, RSMP
+Currently incompatible with: RSMP/SRBWaterfall Effects
 
 # Installation Instructions
 
